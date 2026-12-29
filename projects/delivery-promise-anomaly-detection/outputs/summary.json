@@ -1,0 +1,24 @@
+{
+  "orders": 6000,
+  "outcomes": {
+    "on_time": 5565,
+    "early": 234,
+    "late": 201
+  },
+  "early_or_late_pct": 7.2,
+  "detection": {
+    "injected_faults": 526,
+    "flagged_anomalies": 435,
+    "true_positives": 429,
+    "false_positives": 6,
+    "false_negatives": 97,
+    "precision": 0.986,
+    "recall": 0.816,
+    "f1": 0.893
+  },
+  "corrected_scenario": {
+    "early_or_late_before": 435,
+    "early_or_late_after_fix": 101,
+    "reduction_pct": 76.8
+  }
+}

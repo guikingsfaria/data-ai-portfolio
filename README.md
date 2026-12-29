@@ -11,7 +11,7 @@ used throughout, with sources cited in each project.
 
 | Project | Area | What it shows |
 | --- | --- | --- |
-| _First projects landing soon_ | — | — |
+| [Delivery Promise Anomaly Detection](projects/delivery-promise-anomaly-detection/) | Data analysis / data quality | SQL data-quality checks and robust anomaly detection on synthetic supply-chain orders: precision 0.986, recall 0.816, and a 76.8% simulated reduction in early/late deliveries after fixing configuration faults |
 
 ## Also on my GitHub
 
