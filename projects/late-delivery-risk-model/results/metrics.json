@@ -1,0 +1,76 @@
+{
+  "data": "synthetic (seed 42), no employer/customer data",
+  "orders": 6000,
+  "train_period": [
+    "2025-01-01",
+    "2025-05-08"
+  ],
+  "test_period": [
+    "2025-05-08",
+    "2025-06-30"
+  ],
+  "late_rate_train": 0.19,
+  "late_rate_test": 0.2383,
+  "costs": {
+    "intervention": 1.0,
+    "late_unacted": 5.0
+  },
+  "models": {
+    "dummy_baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.2383,
+      "brier": 0.1839,
+      "log_loss": 0.5563,
+      "threshold": 0.05,
+      "precision": 0.2383,
+      "recall": 1.0,
+      "flagged_share": 1.0,
+      "expected_cost_per_order": 1.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 1371,
+        "fn": 0,
+        "tp": 429
+      }
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7469,
+      "pr_auc": 0.5329,
+      "brier": 0.1561,
+      "log_loss": 0.4831,
+      "threshold": 0.17,
+      "precision": 0.3903,
+      "recall": 0.697,
+      "flagged_share": 0.4256,
+      "expected_cost_per_order": 0.7867,
+      "confusion_matrix": {
+        "tn": 904,
+        "fp": 467,
+        "fn": 130,
+        "tp": 299
+      }
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.6983,
+      "pr_auc": 0.4528,
+      "brier": 0.166,
+      "log_loss": 0.5188,
+      "threshold": 0.18,
+      "precision": 0.3914,
+      "recall": 0.5548,
+      "flagged_share": 0.3378,
+      "expected_cost_per_order": 0.8683,
+      "confusion_matrix": {
+        "tn": 1001,
+        "fp": 370,
+        "fn": 191,
+        "tp": 238
+      }
+    }
+  },
+  "reference_policies": {
+    "never_intervene": 1.1917,
+    "always_intervene": 1.0
+  },
+  "best_model_by_pr_auc": "logistic_regression"
+}

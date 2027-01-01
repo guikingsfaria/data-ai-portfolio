@@ -1,0 +1,16 @@
+feature,importance_mean,importance_std
+supplier_delay_days,0.104,0.0049
+promised_lead_days,0.028,0.0062
+carrier,0.022,0.0037
+weight_kg,0.019,0.0045
+warehouse_load,0.019,0.0039
+distance_km,0.0184,0.0038
+manual_lead_time,0.01,0.0023
+weather_risk_forecast,0.0052,0.0019
+items_count,0.0048,0.0025
+address_quality_score,0.0045,0.0013
+region,0.0026,0.0013
+order_weekday,0.0011,0.0033
+product_category,0.0009,0.0024
+is_peak_season,0.0,0.0
+stock_available,-0.0007,0.0011

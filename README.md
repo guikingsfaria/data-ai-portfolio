@@ -12,6 +12,7 @@ used throughout, with sources cited in each project.
 | Project | Area | What it shows |
 | --- | --- | --- |
 | [Delivery Promise Anomaly Detection](projects/delivery-promise-anomaly-detection/) | Data analysis / data quality | SQL data-quality checks and robust anomaly detection on synthetic supply-chain orders: precision 0.986, recall 0.816, and a 76.8% simulated reduction in early/late deliveries after fixing configuration faults |
+| [Late Delivery Risk Model](projects/late-delivery-risk-model/) | Machine learning | Leakage-free late-delivery prediction at promise time on synthetic orders: temporal split, cost-based intervention threshold, PR-AUC 0.533 and ~34% lower expected cost than never intervening |
 
 ## Also on my GitHub
 
